@@ -1,0 +1,10 @@
+h1{color: tomato}
+.blue-text {color:blue}
+#special{background:gold; font-size:30px; padding: 20px;}
+div{display:flex; justify-content:space-between;}
+body{font-family: arial,sans-serif;}
+h1:hover{ color:blue;}
+@media (max-width:600px){
+    body{background-color: tomato;}
+h1 {color: white}
+}
